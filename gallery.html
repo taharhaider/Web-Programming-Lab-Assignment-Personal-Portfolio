@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taha Haider — Gallery</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="top-nav">
+    <a href="index.html" class="site-logo">Taha<span> Haider</span></a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="profile.html">Profile</a></li>
+      <li><a href="gallery.html" class="active">Gallery</a></li>
+      <li><a href="career.html">Career Goals</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="main-content">
+
+    <div class="page-title-area">
+      <span class="label-tag">Captured Moments</span>
+      <h1 class="section-heading">Gallery</h1>
+      <p class="section-subtext">A visual look at my hobbies, campus life, and personal interests.</p>
+    </div>
+
+    <div class="photo-grid">
+
+      <div class="photo-item">
+        <img src="images/project.jpg" class="photo-image">
+        <div class="photo-caption">
+          <h4>Fintech Project</h4>
+          <p>A screenshot from one of my university projects.</p>
+        </div>
+      </div>
+
+      <div class="photo-item">
+        <img src="images/setup.jpg" class="photo-image">
+        <div class="photo-caption">
+          <h4>My Desk Setup</h4>
+          <p>Where I study, code, and read about markets.</p>
+        </div>
+      </div>
+
+      <div class="photo-item">
+        <img src="images/hike.jpg" class="photo-image">
+        <div class="photo-caption">
+          <h4>Weekend Hike</h4>
+          <p>Taking a break from screens and exploring nature.</p>
+        </div>
+      </div>
+
+      <div class="photo-item">
+        <img src="images/market.jpg" class="photo-image">
+        <div class="photo-caption">
+          <h4>Market Analysis</h4>
+          <p>Experimenting with stock data and charts in Python.</p>
+        </div>
+      </div>
+
+      <div class="photo-item">
+        <img src="images/fast.jpg" class="photo-image">
+        <div class="photo-caption">
+          <h4>FAST NUCES Campus</h4>
+          <p>A memorable day during semester at university.</p>
+        </div>
+      </div>
+
+      <div class="photo-item">
+        <<img src="images/seminar.jpg" class="photo-image">
+        <div class="photo-caption">
+          <h4>University Seminar</h4>
+          <p>Attending a talk on digital banking and payments.</p>
+        </div>
+      </div>
+
+      <div class="photo-item">
+        <img src="images/photo.jpg" class="photo-image">
+        <div class="photo-caption">
+          <h4>Street Photography</h4>
+          <p>Exploring the city and capturing everyday moments.</p>
+        </div>
+      </div>
+
+      <div class="photo-item">
+        <img src="images/football.jpg" class="photo-image">
+        <div class="photo-caption">
+          <h4>Football with Friends</h4>
+          <p>Weekend matches to stay active and unwind.</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 <span>Taha Haider</span>. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('menuToggle').addEventListener('click', () =>
+      document.getElementById('navMenu').classList.toggle('open'));
+  </script>
+
+</body>
+</html>

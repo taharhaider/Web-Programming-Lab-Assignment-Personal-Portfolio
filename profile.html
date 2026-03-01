@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taha Haider — Profile</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <nav class="top-nav">
+    <a href="index.html" class="site-logo">Taha<span> Haider</span></a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="profile.html" class="active">Profile</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="career.html">Career Goals</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="main-content">
+
+    <div class="page-title-area">
+      <span class="label-tag">Who I Am</span>
+      <h1 class="section-heading">Personal Profile</h1>
+      <p class="section-subtext">My background, education, and what drives me every day.</p>
+    </div>
+
+    <div class="profile-layout">
+
+      <div class="photo-column">
+        <img src="images/profile.jpg" alt="Taha Haider" class="profile-photo">
+        </div>
+
+        <div class="social-row">
+          <a href="https://linkedin.com" target="_blank" class="social-button">LinkedIn</a>
+          <a href="https://github.com" target="_blank" class="social-button">GitHub</a>
+          <a href="mailto:taha@email.com" class="social-button">Email</a>
+        </div>
+      </div>
+
+      <div class="bio-column">
+        <h2>Taha Haider</h2>
+        <p class="person-role">Financial Technology Student &amp; Aspiring Fintech Developer</p>
+
+        <p class="bio-text">
+          Hello! I'm Taha Haider, a Financial Technology student at the National University
+          of Computer and Emerging Sciences (FAST NUCES). My degree sits at the crossroads
+          of software engineering and financial systems — and that's exactly the space I want
+          to build my career in.
+        </p>
+        <p class="bio-text">
+          I'm drawn to the idea of using technology to fix real problems in finance — whether
+          that's making payments faster, building smarter tools for investors, or improving
+          how institutions manage risk. Outside of studying, I enjoy working on personal
+          coding projects, following financial markets, and reading about how technology is
+          reshaping the global economy.
+        </p>
+
+        <table class="details-table">
+          <tr>
+            <td>Full Name</td>
+            <td>Taha Haider</td>
+          </tr>
+          <tr>
+            <td>University</td>
+            <td>FAST NUCES</td>
+          </tr>
+          <tr>
+            <td>Degree</td>
+            <td>BS Financial Technology</td>
+          </tr>
+          <tr>
+            <td>Semester</td>
+            <td>Spring 2026</td>
+          </tr>
+          <tr>
+            <td>Location</td>
+            <td>Pakistan</td>
+          </tr>
+          <tr>
+            <td>Languages</td>
+            <td>English, Urdu</td>
+          </tr>
+        </table>
+
+        <a href="contact.html" class="btn-solid">Get In Touch</a>
+      </div>
+
+    </div>
+
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 <span>Taha Haider</span>. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('menuToggle').addEventListener('click', () =>
+      document.getElementById('navMenu').classList.toggle('open'));
+  </script>
+
+</body>
+</html>

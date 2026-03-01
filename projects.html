@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taha Haider — Projects</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <nav class="top-nav">
+    <a href="index.html" class="site-logo">Taha<span> Haider</span></a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="profile.html">Profile</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="career.html">Career Goals</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="main-content">
+
+    <div class="page-title-area">
+      <span class="label-tag">What I've Built</span>
+      <h1 class="section-heading">Projects</h1>
+      <p class="section-subtext">A selection of projects that show how I think and what I can build.</p>
+    </div>
+
+    <div class="projects-list">
+
+      <div class="project-box">
+        <div class="project-details">
+          <h3 class="project-name">Personal Portfolio Website</h3>
+          <p class="project-summary">
+            This very portfolio — a fully responsive multi-page personal website built from scratch
+            using only HTML and CSS. Styled after the Kawsar dark theme.
+          </p>
+          <div class="tag-row">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">Responsive Design</span>
+          </div>
+          <div class="project-action-row">
+            <a href="#" class="project-action-link">GitHub →</a>
+            <a href="#" class="project-action-link">Live Demo →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-box">
+        <div class="project-details">
+          <h3 class="project-name">Personal Finance Tracker</h3>
+          <p class="project-summary">
+            A C++ command-line application that tracks income, expenses, and savings.
+            Generates a monthly summary and flags overspending in any category.
+          </p>
+          <div class="tag-row">
+            <span class="tag">C++</span>
+            <span class="tag">File I/O</span>
+            <span class="tag">OOP</span>
+          </div>
+          <div class="project-action-row">
+            <a href="#" class="project-action-link">GitHub →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-box">
+        <div class="project-details">
+          <h3 class="project-name">Stock Price Analyser</h3>
+          <p class="project-summary">
+            A Python script that fetches historical stock data, calculates basic indicators
+            (moving averages, volatility), and plots the results using matplotlib.
+          </p>
+          <div class="tag-row">
+            <span class="tag">Python</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">Matplotlib</span>
+          </div>
+          <div class="project-action-row">
+            <a href="#" class="project-action-link">GitHub →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-box">
+        <div class="project-details">
+          <h3 class="project-name">Bank Account Simulation</h3>
+          <p class="project-summary">
+            An object-oriented C++ program simulating a basic banking system — accounts,
+            deposits, withdrawals, and transfer history with input validation.
+          </p>
+          <div class="tag-row">
+            <span class="tag">C++</span>
+            <span class="tag">OOP</span>
+            <span class="tag">Data Structures</span>
+          </div>
+          <div class="project-action-row">
+            <a href="#" class="project-action-link">GitHub →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-box">
+        <div class="project-details">
+          <h3 class="project-name">Financial Dashboard (Web)</h3>
+          <p class="project-summary">
+            A browser-based dashboard that displays mock financial data — account balances,
+            recent transactions, and a simple spending breakdown chart.
+          </p>
+          <div class="tag-row">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <div class="project-action-row">
+            <a href="#" class="project-action-link">GitHub →</a>
+            <a href="#" class="project-action-link">Live Demo →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-box">
+        <div class="project-details">
+          <h3 class="project-name">Transaction Database</h3>
+          <p class="project-summary">
+            A relational database project in SQL that models a basic payment system —
+            users, accounts, and transactions with queries for reporting and analysis.
+          </p>
+          <div class="tag-row">
+            <span class="tag">SQL</span>
+            <span class="tag">Relational DB</span>
+            <span class="tag">Queries</span>
+          </div>
+          <div class="project-action-row">
+            <a href="#" class="project-action-link">GitHub →</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 <span>Taha Haider</span>. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('menuToggle').addEventListener('click', () =>
+      document.getElementById('navMenu').classList.toggle('open'));
+  </script>
+
+</body>
+</html>

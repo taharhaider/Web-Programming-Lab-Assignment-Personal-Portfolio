@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taha Haider — Portfolio</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <nav class="top-nav">
+    <a href="index.html" class="site-logo">Taha<span> Haider</span></a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="profile.html">Profile</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="career.html">Career Goals</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="main-content">
+
+    <section class="intro-section">
+      <div class="intro-text">
+        <span class="status-badge">Open to Opportunities</span>
+        <h1>
+          Building the future of<br>
+          <em>finance</em> through<br>
+          technology.
+        </h1>
+        <p class="intro-blurb">
+          I'm Taha Haider, a Financial Technology student at FAST NUCES. I'm passionate
+          about the intersection of finance and software — building systems that make
+          money move smarter, faster, and more fairly.
+        </p>
+        <div class="intro-buttons">
+          <a href="projects.html" class="btn-solid">View My Work</a>
+          <a href="contact.html" class="btn-bordered">Get In Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="tools-strip">
+      <p class="tools-label">Technologies &amp; Tools I Work With</p>
+      <div class="tools-list">
+        <span>C++</span>
+        <span>Python</span>
+        <span>JavaScript</span>
+        <span>SQL</span>
+        <span>Excel / VBA</span>
+        <span>Git</span>
+        <span>Figma</span>
+      </div>
+    </div>
+
+    <section class="content-section">
+      <span class="label-tag">What I Do</span>
+      <h2 class="section-heading">Fintech — where code<br>meets capital.</h2>
+      <p class="section-subtext">
+        I study the systems that power banking, payments, and financial analysis.
+        Whether it's writing efficient algorithms or understanding how markets work,
+        I bring a technical and analytical mindset to every problem.
+      </p>
+
+      <div class="three-columns">
+        <div class="info-card">
+          <div style="font-size:1.8rem; margin-bottom:1rem;"></div>
+          <h3 style="font-size:1rem; margin-bottom:0.5rem;">Financial Systems</h3>
+          <p style="font-size:0.875rem; color:var(--text-muted); line-height:1.7;">
+            Understanding how banking, payments, and trading platforms are built and how they scale.
+          </p>
+        </div>
+        <div class="info-card">
+          <div style="font-size:1.8rem; margin-bottom:1rem;"></div>
+          <h3 style="font-size:1rem; margin-bottom:0.5rem;">Software Development</h3>
+          <p style="font-size:0.875rem; color:var(--text-muted); line-height:1.7;">
+            Building clean, efficient programs in C++ and Python — from data structures to full applications.
+          </p>
+        </div>
+        <div class="info-card">
+          <div style="font-size:1.8rem; margin-bottom:1rem;"></div>
+          <h3 style="font-size:1rem; margin-bottom:0.5rem;">Data &amp; Analysis</h3>
+          <p style="font-size:0.875rem; color:var(--text-muted); line-height:1.7;">
+            Working with data to draw meaningful conclusions — using SQL, Python, and spreadsheet tools.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 <span>Taha Haider</span>. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('menuToggle').addEventListener('click', () =>
+      document.getElementById('navMenu').classList.toggle('open'));
+  </script>
+
+</body>
+</html>
